@@ -1,1 +1,1 @@
-const sum = (3+2)
+const sum = (3-2)
